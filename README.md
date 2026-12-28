@@ -20,8 +20,4 @@ This repository contains the source code of UltraNova.
 
 Status
 
-Active development.
-
-License
-
-See the "LICENSE" (LICENSE) file.
+Active development
